@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="porcelain">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artists & Booking — Lustre &amp; Glaze Nail Atelier</title>
+  <meta name="description" content="Lustre & Glaze Nail Atelier: HEMA-free Japanese soft gel manicures, interactive 5-nail shape and shade customizer, and artist appointments.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('lustre_theme');
+        if (saved === 'porcelain' || saved === 'matcha' || saved === 'obsidian') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Prata&family=Sen:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html">
+        <svg class="brand-svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+  <rect x="2" y="2" width="36" height="36" rx="10" stroke="currentColor" stroke-width="1.6"/>
+  <rect x="13" y="8" width="14" height="24" rx="7" fill="var(--accent)" fill-opacity="0.22" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M15 15C16.5 11.5 23.5 11.5 25 15" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
+        <span class="brand-text">
+          <span class="brand-name">Lustre &amp; Glaze</span>
+          <span class="brand-sub">Japanese Gel Nail Atelier</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">The Atelier</a>
+        <a class="nav-link" href="menu.html">Sets &amp; Customizer</a>
+        <a class="nav-link" href="book.html" aria-current="page">Artists &amp; Booking</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="theme-switcher" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-theme-set="porcelain" aria-pressed="true">Porcelain</button>
+          <button type="button" class="theme-btn" data-theme-set="matcha" aria-pressed="false">Matcha</button>
+          <button type="button" class="theme-btn" data-theme-set="obsidian" aria-pressed="false">Obsidian</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile menu">
+    <div class="mobile-drawer-panel">
+      <div class="drawer-header">
+        <span class="brand-name">Lustre &amp; Glaze</span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile navigation">
+        <a class="nav-link" href="index.html"><span>01 · The Atelier</span><span>&rarr;</span></a>
+        <a class="nav-link" href="menu.html"><span>02 · Sets &amp; Customizer</span><span>&rarr;</span></a>
+        <a class="nav-link" href="book.html" aria-current="page"><span>03 · Artists &amp; Booking</span><span>&rarr;</span></a>
+      </nav>
+      <div>
+        <span class="eyebrow">Atelier Palette</span>
+        <div class="drawer-theme-row">
+          <button type="button" class="theme-btn" data-theme-set="porcelain" aria-pressed="true">Porcelain</button>
+          <button type="button" class="theme-btn" data-theme-set="matcha" aria-pressed="false">Matcha</button>
+          <button type="button" class="theme-btn" data-theme-set="obsidian" aria-pressed="false">Obsidian</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Page 03 · Artists &amp; Appointment Desk</span>
+        <h1>Choose your nail artist &amp; confirm your chair.</h1>
+        <p>Any custom nail set built on Sets &amp; Customizer attaches automatically to your appointment dossier so your artist prepares your exact pot gels ahead of arrival.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="artists-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Resident Nail Artists</span>
+            <h2 id="artists-heading">Three specialists trained in Tokyo &amp; Seoul.</h2>
+          </div>
+          <p class="section-lead">Select your preferred artist below to pair with your booking request.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="artist-card is-selected" data-artist-card="mina">
+            <span class="eyebrow">Lead Specialist · 9 Yrs</span>
+            <h3>Mina Takahashi</h3>
+            <p style="color:var(--fg-muted);font-size:15px;">Known for translucent syrup gradients, glass-smooth structured apexes, and whisper-thin micro-French lines.</p>
+            <span class="mono" style="font-size:13px;color:var(--fg-muted);">Tue – Sat · SoHo Loft</span>
+            <button type="button" class="btn btn-primary artist-pick-btn" style="margin-top:auto;width:100%;">Selected Artist</button>
+          </article>
+
+          <article class="artist-card" data-artist-card="clara">
+            <span class="eyebrow">Editorial Artist · 7 Yrs</span>
+            <h3>Clara Vance</h3>
+            <p style="color:var(--fg-muted);font-size:15px;">Specializes in soft-gel Apres extensions, sculptural 3D water-droplet reliefs, and metallic chrome accents.</p>
+            <span class="mono" style="font-size:13px;color:var(--fg-muted);">Wed – Sun · SoHo Loft</span>
+            <button type="button" class="btn btn-secondary artist-pick-btn" style="margin-top:auto;width:100%;">Book With Artist</button>
+          </article>
+
+          <article class="artist-card" data-artist-card="sora">
+            <span class="eyebrow">Natural Care · 6 Yrs</span>
+            <h3>Sora Lind</h3>
+            <p style="color:var(--fg-muted);font-size:15px;">Dedicated to BIAB nail rehabilitation, dry Russian cuticle detailing, and bare-nail botanical glosses.</p>
+            <span class="mono" style="font-size:13px;color:var(--fg-muted);">Tue – Fri · SoHo Loft</span>
+            <button type="button" class="btn btn-secondary artist-pick-btn" style="margin-top:auto;width:100%;">Book With Artist</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="booking-desk" aria-labelledby="desk-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Atelier Appointment Desk</span>
+            <h2 id="desk-heading">Lock in your chair &amp; custom shade recipe.</h2>
+          </div>
+          <p class="section-lead">Submitting validates your details and issues an instant Lustre &amp; Glaze reference code.</p>
+        </div>
+
+        <div class="linked-set-banner" aria-live="polite">
+          <div>
+            <span class="eyebrow">Attached Nail Recipe</span>
+            <p id="linked-design-text" style="margin-top:4px;font-size:15px;font-weight:600;">Loading saved nail recipe...</p>
+          </div>
+          <button type="button" class="btn btn-ghost" id="clear-design-btn" style="display:none;">Clear Custom Set</button>
+        </div>
+
+        <div class="customizer-grid">
+          <form class="panel-card" id="atelier-booking-form" novalidate>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="bk-artist">Selected Artist</label>
+                <select id="bk-artist">
+                  <option value="mina">Mina Takahashi (Japanese Gel)</option>
+                  <option value="clara">Clara Vance (Extensions &amp; 3D)</option>
+                  <option value="sora">Sora Lind (BIAB &amp; Natural)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bk-date">Preferred Date</label>
+                <input type="date" id="bk-date" value="2027-01-22" required>
+              </div>
+              <div class="field">
+                <label for="bk-time">Appointment Slot</label>
+                <select id="bk-time">
+                  <option value="10:30">10:30 AM</option>
+                  <option value="13:00" selected>1:00 PM</option>
+                  <option value="16:00">4:00 PM</option>
+                  <option value="18:15">6:15 PM</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bk-name">Client Full Name</label>
+                <input type="text" id="bk-name" placeholder="e.g. Elena Park" autocomplete="name" required>
+              </div>
+              <div class="field" style="grid-column:1 / -1;">
+                <label for="bk-email">Email Address</label>
+                <input type="email" id="bk-email" placeholder="elena@example.com" autocomplete="email" required>
+              </div>
+              <div class="field" style="grid-column:1 / -1;">
+                <label for="bk-notes">Inspiration Notes or Existing Gel Info (Optional)</label>
+                <textarea id="bk-notes" placeholder="Mention existing hard gel/acrylic removal or sensitivity notes..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-error" id="bk-error" role="alert"></div>
+
+            <div style="margin-top:14px;">
+              <button type="submit" class="btn btn-primary" id="bk-submit-btn">Confirm Chair Request</button>
+            </div>
+
+            <div class="conf-box" id="bk-confirmation" role="status" aria-live="polite">
+              <span class="eyebrow" style="color:var(--status-ok);">Appointment Logged</span>
+              <div class="conf-code" id="conf-code">LG-0000</div>
+              <p id="conf-details" style="font-size:15px;"></p>
+            </div>
+          </form>
+
+          <aside class="panel-card">
+            <span class="eyebrow">Appointment Summary</span>
+            <h3 style="font-size:24px;margin-top:6px;">Prepared for your arrival.</h3>
+            <div class="summary-lines tabular" style="margin-top:14px;">
+              <div class="summary-row"><span>Estimated Total</span><strong class="mono" id="bk-est-price" style="color:var(--accent);font-size:22px;">$68</strong></div>
+              <div class="summary-row"><span>Chair Time Reserved</span><strong class="mono" id="bk-est-time">65 min</strong></div>
+              <div class="summary-row"><span>Complimentary</span><span>Roasted Hojicha Tea</span></div>
+              <div class="summary-row"><span>Reschedule Policy</span><span>Free up to 24h prior</span></div>
+            </div>
+            <p style="font-size:14px;color:var(--fg-muted);">
+              No deposit charged online. Payment is settled in-studio after your final gloss cure.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-mark" style="margin-bottom:8px;">
+            <svg class="brand-svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+  <rect x="2" y="2" width="36" height="36" rx="10" stroke="currentColor" stroke-width="1.6"/>
+  <rect x="13" y="8" width="14" height="24" rx="7" fill="var(--accent)" fill-opacity="0.22" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M15 15C16.5 11.5 23.5 11.5 25 15" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
+            <span class="brand-text">
+              <span class="brand-name">Lustre &amp; Glaze</span>
+              <span class="brand-sub">Nail Atelier · SoHo</span>
+            </span>
+          </div>
+          <p style="color:var(--fg-muted);font-size:14px;max-width:34ch;">
+            HEMA-free Japanese soft gels, hospital-grade autoclave sterilization, and quiet one-on-one appointments.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Atelier Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">The Atelier & Craft</a></li>
+            <li><a href="menu.html">5-Nail Customizer & Menu</a></li>
+            <li><a href="book.html">Artists & Appointments</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Studio Desk</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@lustreandglaze.example">hello@lustreandglaze.example</a></li>
+            <li><a href="tel:+12125550186">+1 (212) 555-0186</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours &amp; Care</h4>
+          <ul class="footer-links">
+            <li><span class="mono" style="display:inline-flex;align-items:center;min-height:44px;color:var(--fg-muted);">Tue – Sun · 10:00 – 20:00</span></li>
+            <li><span style="display:inline-flex;align-items:center;min-height:44px;color:var(--fg-muted);">48 Mercer Loft, Suite 3B</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lustre &amp; Glaze Nail Atelier. Sample studio data for demonstration.</span>
+        <span class="mono">HEMA-Free · Autoclave Sterilized · By Appointment</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
